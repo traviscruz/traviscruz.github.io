@@ -9,7 +9,41 @@
 </head>
 <body>
 
-<?php include 'header.html'; ?>
+<!-- header.html -->
+<header class="site-header">
+  <div class="logo">
+    <a href="index.html">
+      <img src="assets/images/travis-logo.png" alt="Travis Logo" />
+    </a>
+  </div>
+
+  <nav class="nav-links">
+    <ul>
+      <li>
+        <a href="index.html">
+          <img src="assets/icons/home-ic.png" alt="Home" />
+        </a>
+      </li>
+      <li>
+        <a href="#about">
+          <img src="assets/icons/about-ic.png" alt="About" />
+        </a>
+      </li>
+      <li>
+        <a href="#services">
+          <img src="assets/icons/projects-ic.png" alt="Services" />
+        </a>
+      </li>
+      <li>
+        <a href="#contact">
+          <img src="assets/icons/contact-ic.png" alt="Contact" />
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<script src="header.js"></script>
 
 
     <section class="hero fade-up">
@@ -36,7 +70,7 @@
     <!-- Projects Section -->
     <section class="projects fade-up">
         <div class="project-card">
-            <a href="https://www.tiktok.com" target="_blank" class="glass-card-link">
+            <a href="coming-soon.html"  class="glass-card-link">
                 <video src="assets/videos/1036.mp4" muted autoplay loop playsinline></video>
             </a>
             <h2>10:36</h2>
@@ -45,7 +79,7 @@
         </div>
 
         <div class="project-card">
-            <a href="https://www.tiktok.com" target="_blank" class="glass-card-link">
+            <a href="coming-soon.html" class="glass-card-link">
                 <video src="assets/videos/gameboy.mp4" muted autoplay loop playsinline></video>
             </a>
             <h2>GAMEBOY</h2>
@@ -54,7 +88,7 @@
         </div>
 
         <div class="project-card">
-            <a href="https://www.tiktok.com" target="_blank" class="glass-card-link">
+            <a href="coming-soon.html" class="glass-card-link">
                 <video src="assets/videos/mars.mp4" muted autoplay loop playsinline></video>
             </a>
             <h2>MARS</h2>
@@ -70,7 +104,7 @@
             <span class="more-work-bottom">See some other work I have done</span>
         </div>
        <div class="buttons">
-            <button class="btn primary more-projects-btn" onclick="window.location.href='projects.php'">
+            <button class="btn primary more-projects-btn" onclick="window.location.href='projects.html'">
                 <img src="assets/icons/new-arrow-up.png" alt="Arrow icon" />
             </button>
         </div>
@@ -100,7 +134,7 @@
             <span class="more-work-bottom">Look at other websites I've built</span>
         </div>
         <div class="buttons">
-            <button class="btn primary more-projects-btn" onclick="window.location.href='websites.php'">
+            <button class="btn primary more-projects-btn" onclick="window.location.href='websites.html'">
                 <img src="assets/icons/new-arrow-down.png" alt="Arrow icon" />
             </button>
         </div>
@@ -210,5 +244,39 @@
 </body>
 </html>
 
-<?php include 'contact.html'; ?>
-<?php include 'footer.html'; ?>
+<!-- Contact Section -->
+    <section class="services-container fade up" id="contact">
+        <div class="services-top">
+        <!-- Label -->
+        <p class="services-label">(CONTACT)</p>
+    </div>
+    <div class="email-div">
+    <p class="contact-email">
+        <a href="mailto:melgranttravis@gmail.com">
+            <span>m</span><span>e</span><span>l</span><span>g</span><span>r</span><span>a</span><span>n</span><span>t</span><span>t</span><span>r</span><span>a</span><span>v</span><span>i</span><span>s</span><span class="email-at">@</span><br><span>g</span><span>m</span><span>a</span><span>i</span><span>l</span><span class="email-dot">.</span><span class="email-com">c</span><span class="email-com">o</span><span class="email-com">m</span>
+        </a>
+    </p>
+    </div>
+
+</section>
+<footer class="site-footer">
+  <div class="footer-left">
+    © <span id="year"></span> All Rights Reserved
+  </div>
+  <div class="footer-right">
+    <a href="https://github.com/traviscruz" target="_blank">
+      <img src="assets/icons/github.png" alt="GitHub" />
+    </a>
+    <a href="https://instagram.com/melgranttravis" target="_blank">
+      <img src="assets/icons/instagram.png" alt="Instagram" />
+    </a>
+    <a href="http://facebook.com/melgrantcruz" target="_blank">
+      <img src="assets/icons/facebook.png" alt="Facebook" />
+    </a>
+  </div>
+</footer>
+
+<script>
+  // Auto-update year
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
